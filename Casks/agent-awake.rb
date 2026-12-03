@@ -1,6 +1,6 @@
 cask "agent-awake" do
-  version "2.1.0"
-  sha256 "5341a16c0c372458f1c13a7bbb6ffc7fd39ab4ef5b740eea98c66ba58431ee7b"
+  version "2.1.1"
+  sha256 "466bee2b253d689425f39d9087d83796165aee75473f99ade367bff0bbef424a"
 
   url "https://github.com/mchibisov/agent-awake/releases/download/v#{version}/AgentAwake-#{version}.zip"
   name "Agent Awake"
