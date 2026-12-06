@@ -1,6 +1,6 @@
 cask "ai-kill-switch" do
-  version "1.1.1"
-  sha256 "863f69f0a5f39277cae7b83a1c1a9ba60c00379b4b46df83d7db4a8e92a4b407"
+  version "1.1.2"
+  sha256 "9eea9cda7f26cee1e01bf1cf3eb14ebed693300952c8896146c8b3438d82f31b"
 
   url "https://github.com/mchibisov/ai-kill-switch/releases/download/v#{version}/AIKillSwitch-#{version}.zip"
   name "AI Kill Switch"
